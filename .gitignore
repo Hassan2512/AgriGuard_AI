@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Large raw datasets (never push to GitHub)
+data/original/
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
